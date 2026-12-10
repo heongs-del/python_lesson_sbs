@@ -2,6 +2,8 @@
 
 *.webp
 *.png
+*.xlsx
+*.csv
 
 news_config.json
 weather_config.json
